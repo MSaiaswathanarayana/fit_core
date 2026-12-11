@@ -1,0 +1,12 @@
+{
+  "name": "fitcore-ai",
+  "version": "4.0.0",
+  "private": true,
+  "description": "FITCORE AI: fitness, Indian nutrition, bodybuilding, mindfulness, with server accounts, backups and AI features",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "train": "python train.py"
+  },
+  "engines": { "node": ">=18" }
+}
