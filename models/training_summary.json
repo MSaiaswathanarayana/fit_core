@@ -1,0 +1,14 @@
+{
+  "food_clusters": {
+    "0": "Sodium-dense",
+    "1": "Balanced / light",
+    "2": "Iron-dense",
+    "3": "Carb-dense",
+    "4": "Folate-dense",
+    "5": "Fat-dense"
+  },
+  "food_inertia": 4684.448630226553,
+  "exercises": 1324,
+  "foods": 1014,
+  "har_test_accuracy": 0.9290804207668816
+}

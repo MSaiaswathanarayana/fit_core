@@ -1,0 +1,11 @@
+{
+  "test_accuracy": 0.9291,
+  "per_class_f1": {
+    "LAYING": 1.0,
+    "SITTING": 0.899,
+    "STANDING": 0.909,
+    "WALKING": 0.936,
+    "WALKING_DOWNSTAIRS": 0.915,
+    "WALKING_UPSTAIRS": 0.907
+  }
+}
